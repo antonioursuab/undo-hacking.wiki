@@ -1,0 +1,24 @@
+									<div class='container'>
+										<div class='col-xs-10 col-sm-10 col-md-10'>
+											<br />
+											<p class='text-muted'>
+												Diseñado y desarrollo por Antonio Ursúa Bayona - ".date("Y")."
+											</p>
+										</div>
+										<div class='col-xs-2 col-sm-2 col-md-2'>
+											<br />
+											<p class='text-muted'>
+												<a href='http://www.linkedin.com/in/antonioursuabayona' style='color:rgb(17,85,204)' target='_blank'>
+													<img src='http://images.wisestamp.com/linkedin.png' width='26'>
+												</a>
+
+												<a href='https://twitter.com/ursua_b' style='color:rgb(17,85,204)' target='_blank'>
+													<img src='http://images.wisestamp.com/twitter.png' width='26'>
+												</a>
+
+												<a href='http://aursua.blogspot.com.es/' style='color:rgb(17,85,204)' target='_blank'>
+													<img src='http://images.wisestamp.com/blogger.png' width='26'>
+												</a>												
+											</p>
+										</div>
+									</div>

@@ -1,0 +1,1 @@
+Para poder utilizar el Script deberemos subirlo al raíz de nuestro sitio web, de tal manera que podamos acceder a el de la siguiente manera: www.misitioweb.com/undo_hacking.php
